@@ -1,0 +1,15 @@
+{
+  "name": "measured-sem",
+  "description": "B2B search and AI visibility skills from Measured SEM",
+  "owner": {
+    "name": "Measured SEM",
+    "url": "https://measuredsem.com"
+  },
+  "plugins": [
+    {
+      "name": "b2b-search-kit",
+      "source": "./plugins/b2b-search-kit",
+      "description": "Content refresh planning, page audits that deliver the updated page, listicle rewrites for AI citations, AI visibility reports and AI shortlist gap finding for B2B sites"
+    }
+  ]
+}

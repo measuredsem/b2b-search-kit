@@ -1,0 +1,110 @@
+[
+ {
+  "check_no": 7,
+  "engine": "Perplexity",
+  "prompt": "is larkpost good for agencies",
+  "brand": "Larkpost",
+  "framing": "Qualifying",
+  "text": "Larkpost works well for small teams, though agencies may find its client permissions limited.",
+  "note": "Client permissions shipped in October; the answer cites a 2025 review."
+ },
+ {
+  "check_no": 7,
+  "engine": "ChatGPT",
+  "prompt": "larkpost pricing",
+  "brand": "Larkpost",
+  "framing": "Inaccurate",
+  "text": "Larkpost does not offer a free plan.",
+  "note": "The pricing page lists a free plan for up to three users."
+ },
+ {
+  "check_no": 7,
+  "engine": "Google AI Mode",
+  "prompt": "larkpost vs mailwren",
+  "brand": "Larkpost",
+  "framing": "Narrow positioning",
+  "text": "Larkpost is mainly a Gmail add-on for routing support emails.",
+  "note": "Larkpost sells a full shared inbox with assignments and reporting."
+ },
+ {
+  "check_no": 7,
+  "engine": "ChatGPT",
+  "prompt": "larkpost reviews",
+  "brand": "Larkpost",
+  "framing": "Critical",
+  "text": "Some reviewers mention slow search on large inboxes.",
+  "note": ""
+ },
+ {
+  "check_no": 7,
+  "engine": "Perplexity",
+  "prompt": "best shared inbox for small sales teams",
+  "brand": "Larkpost",
+  "framing": "Positive",
+  "text": "Larkpost is quick to set up and keeps assignments visible to the whole team.",
+  "note": ""
+ },
+ {
+  "check_no": 7,
+  "engine": "ChatGPT",
+  "prompt": "shared inbox software for agencies",
+  "brand": "Larkpost",
+  "framing": "Positive",
+  "text": "Larkpost lets agencies give each client a separate inbox with its own rules.",
+  "note": ""
+ },
+ {
+  "check_no": 7,
+  "engine": "Google AI Overviews",
+  "prompt": "best shared inbox for small sales teams",
+  "brand": "Larkpost",
+  "framing": "Positive",
+  "text": "Larkpost and Mailwren both offer collision detection so two people do not answer the same email.",
+  "note": ""
+ },
+ {
+  "check_no": 7,
+  "engine": "Google AI Mode",
+  "prompt": "mailwren alternatives",
+  "brand": "Larkpost",
+  "framing": "Neutral",
+  "text": "Larkpost offers a per-user monthly plan.",
+  "note": ""
+ },
+ {
+  "check_no": 6,
+  "engine": "ChatGPT",
+  "prompt": "larkpost pricing",
+  "brand": "Larkpost",
+  "framing": "Inaccurate",
+  "text": "Larkpost does not offer a free plan.",
+  "note": ""
+ },
+ {
+  "check_no": 6,
+  "engine": "Perplexity",
+  "prompt": "is larkpost good for agencies",
+  "brand": "Larkpost",
+  "framing": "Qualifying",
+  "text": "Larkpost may not suit larger agencies that need client permissions.",
+  "note": ""
+ },
+ {
+  "check_no": 6,
+  "engine": "ChatGPT",
+  "prompt": "larkpost reviews",
+  "brand": "Larkpost",
+  "framing": "Critical",
+  "text": "Users mention slow search on large inboxes.",
+  "note": ""
+ },
+ {
+  "check_no": 6,
+  "engine": "Perplexity",
+  "prompt": "best shared inbox for small sales teams",
+  "brand": "Larkpost",
+  "framing": "Positive",
+  "text": "Larkpost is easy to set up for small teams.",
+  "note": ""
+ }
+]

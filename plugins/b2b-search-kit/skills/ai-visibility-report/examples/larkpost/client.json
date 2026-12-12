@@ -1,0 +1,16 @@
+{
+ "client": "Larkpost",
+ "brands": [
+  "Larkpost",
+  "Larkpost Inbox"
+ ],
+ "competitors": [
+  "Mailwren",
+  "Postharbor",
+  "Sendloft"
+ ],
+ "prepared_by": "Example Agency (fictional sample data)",
+ "data_source": "Fictional sample data for demonstration",
+ "next_check": "2026-12-14",
+ "credit": true
+}

@@ -1,0 +1,37 @@
+[
+ {
+  "group": "All prompts",
+  "kind": "All",
+  "order": 0
+ },
+ {
+  "group": "Branded",
+  "kind": "Branded",
+  "order": 1
+ },
+ {
+  "group": "Unbranded",
+  "kind": "Branded",
+  "order": 2
+ },
+ {
+  "group": "Alternatives",
+  "kind": "Topic",
+  "order": 3
+ },
+ {
+  "group": "Pricing",
+  "kind": "Topic",
+  "order": 4
+ },
+ {
+  "group": "Use cases",
+  "kind": "Topic",
+  "order": 5
+ },
+ {
+  "group": "Problem stage",
+  "kind": "Topic",
+  "order": 6
+ }
+]

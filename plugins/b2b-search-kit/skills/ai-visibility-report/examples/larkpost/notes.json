@@ -1,0 +1,19 @@
+{
+ "findings": [
+  {
+   "title": "Pricing answers leave Larkpost out",
+   "evidence": "Larkpost is named in 1 of 12 unbranded Pricing answers this check, and Mailwren is the brand 6 of those answers favor.",
+   "action": "A public pricing page that compares plans per user could give engines something current to cite."
+  },
+  {
+   "title": "ChatGPT repeats an outdated pricing claim",
+   "evidence": "ChatGPT says Larkpost has no free plan in both checks; the pricing page lists one for up to three users.",
+   "action": "Update third-party review profiles and the pricing page's plain-text plan names, then recheck in two weeks."
+  },
+  {
+   "title": "Agency use case is improving",
+   "evidence": "Larkpost is recommended in 5 of 12 unbranded Use cases answers, up from 2 the check before, but Perplexity still calls client permissions limited.",
+   "action": "Publish a short agencies page that shows client permissions, with a changelog date."
+  }
+ ]
+}

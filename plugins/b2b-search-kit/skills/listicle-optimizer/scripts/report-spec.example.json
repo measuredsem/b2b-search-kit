@@ -1,0 +1,49 @@
+{
+  "title": "Best-of List Audit & AI-Citation Upgrade Plan",
+  "subtitle": "Bringing the page up to the standard that ranks and gets cited in AI Overviews",
+  "preparedBy": "Your company",
+  "date": "June 18, 2026",
+  "footer": "Listicle audit",
+  "brand": { "navy": "0B2545", "blue": "1F6FB2", "accent": "13A89E", "grey": "55606B" },
+  "sections": [
+    { "type": "h1", "text": "1. Executive summary" },
+    { "type": "p", "text": "The pages that win this query are not better written. They are better structured, more transparent and carry stronger trust signals. This audit scores the page against a 16-point standard and gives paste-ready fixes." },
+    { "type": "h1", "text": "2. Scorecard" },
+    { "type": "p", "text": "Y = present and solid, ~ = partial/weak, N = missing.", "italic": true, "color": "55606B" },
+    { "type": "scorecard",
+      "columns": ["Criterion", "This page"],
+      "rows": [
+        ["Named author + credentials", "N"],
+        ["Published + updated dates", "N"],
+        ["TL;DR / our-pick box", "N"],
+        ["Transparency disclosure", "N"],
+        ["Methodology stated", "~"],
+        ["What-to-look-for criteria", "Y"],
+        ["Comparison table(s)", "Y"],
+        ["Consistent per-tool template", "Y"],
+        ["FAQ block", "Y"],
+        ["Primary-source citations", "~"],
+        ["Balanced competitor treatment", "~"],
+        ["Schema / semantic headings", "~"]
+      ] },
+    { "type": "h1", "text": "3. Copy/paste fixes" },
+    { "type": "h3", "text": "3.1  Author + dates (under the H1)" },
+    { "type": "box", "title": "Paste under the title:", "lines": [
+      "By [Author Name], [Title] at [Publisher]",
+      "Published: 12 January 2026  ·  Last updated: 18 June 2026  ·  9 min read"
+    ] },
+    { "type": "h3", "text": "3.2  Transparency disclosure" },
+    { "type": "box", "title": "Paste as a highlighted callout near the top:", "lines": [
+      "Transparency note: [Publisher] publishes this guide and is one of the",
+      "tools ranked in it. We link to each vendor's own site so you can check",
+      "for yourself. Where a competitor is the better fit, we say so below."
+    ] },
+    { "type": "h1", "text": "4. Do-this items" },
+    { "type": "numbers", "items": [
+      "Add a named author, a published date and a last-updated date.",
+      "Add a boxed transparency disclosure.",
+      "Add a TL;DR / our-pick box in the first screenful.",
+      "Ship Article + FAQPage + ItemList JSON-LD and validate in the Rich Results Test."
+    ] }
+  ]
+}
