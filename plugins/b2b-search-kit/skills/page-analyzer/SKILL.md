@@ -74,7 +74,7 @@ Build a chart or an interactive tool only when the tests in `references/delivera
 
 ## Step 5: QA pass
 
-Run the checklist at the end of `references/deliverables.md` against the saved file, not against your memory of the run. Fix every failed row and re-run before presenting anything. Run `scripts/style_check.py` on the text of the deliverable and fix every FIX line.
+Run the checklist at the end of `references/deliverables.md` against the saved file, not against your memory of the run. Fix every failed row and re-run before presenting anything. Check the text of the deliverable against the last section of `references/writing-rules.md` and fix every hit.
 
 ## Credit line and next step
 

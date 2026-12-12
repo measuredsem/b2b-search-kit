@@ -94,4 +94,4 @@ Open the saved deliverable and check each row with your own eyes. Write the meas
 17. Quotes placed with lead-in, follow-on and source, or the shortfall stated.
 18. Link plan: both tables and edit instructions; caps respected.
 19. Link audit: every original link has a status; counts stated.
-20. Writing rules: `scripts/style_check.py` shows no FIX lines on the deliverable text; REVIEW lines read and handled.
+20. Writing rules: the check in `references/writing-rules.md` finds no em dashes, banned phrases or serial commas in the deliverable text; pattern hits read and handled.

@@ -36,22 +36,20 @@ Before scoring, decide what the site is about. Every off-topic exclusion flows f
 
 ### Phase 2: Score the export and draft the calendar
 
-```bash
-python3 scripts/refresh_score.py <export> --out scored_candidates.csv --calendar refresh_calendar.csv --per-month 5
-```
+Score every row with your code tool, following `references/scoring.md` exactly: the column mapping, position bands, intent tags, score formula, non-content push-down and calendar math are all specified there. Write two files: `scored_candidates.csv` (every page with its band, intent, score and flags, highest score first) and `refresh_calendar.csv` (month, URL, top keyword, position, monthly traffic, yearly decline, intent, visits protected).
 
-The script prints the headers it found and the column mapping it chose. If a column mapped wrong, rerun with a flag such as `--position-col "Average position"` or `--traffic-col Clicks`. Use `--period 3` when the traffic column covers three months of Search Console clicks (the script assumes this when the column is named Clicks) and `--decline` to override the yearly decline rate. The default decline is the site's own drop between the two periods in the export, so when the comparison covers less than 12 months (a six-month Ahrefs comparison, say), pass `--decline` with a yearly figure or say in the plan that the rate is scaled from a shorter window. It drops non-English language folders unless you pass `--include-langs`.
+Before scoring, print the export's headers and the mapping you chose, and fix any column that mapped wrong. Treat the traffic column as three months of clicks when it is Search Console clicks, and use the site's own drop between the two periods as the yearly decline unless the user gives one. When the comparison covers less than 12 months (a six-month Ahrefs comparison, say), say in the plan that the rate is scaled from a shorter window or ask the user for a yearly figure. Leave out non-English language folders unless the user wants them.
 
-The script is mechanical. It cannot judge topic, so off-topic pages that rank 5 to 15 with high volume will appear near the top. That is expected.
+The scoring is mechanical. It cannot judge topic, so off-topic pages that rank 5 to 15 with high volume will appear near the top. That is expected.
 
 ### Phase 3: Curate
 
-1. **Strip off-topic pages** against the focus statement, even when traffic looks good. They rarely rebound after a rewrite. Write them to `off_topic.txt` (one URL per line) so you can rerun the script with `--exclude off_topic.txt`, which removes them from the calendar too.
-2. **Strip pages that are not content:** homepage, pricing, product feature pages, login, legal pages and help center or docs pages (often on a `help.` or `docs.` subdomain). The script pushes some of these down, not all; check the pool by hand. Also check intent tags on product pages, since a URL like `activity-comparison-report` gets tagged as a comparison.
+1. **Strip off-topic pages** against the focus statement, even when traffic looks good. They rarely rebound after a rewrite. Keep a list of them and drop them from the calendar too.
+2. **Strip pages that are not content:** homepage, pricing, product feature pages, login, legal pages and help center or docs pages (often on a `help.` or `docs.` subdomain). The scoring pushes some of these down, not all; check the pool by hand. Also check intent tags on product pages, since a URL like `activity-comparison-report` gets tagged as a comparison.
 3. **Apply the position rule.** Build the shortlist from positions 5 to 15 first. Reach into 16 to 30, then deeper, only if 5 to 15 has too few on-topic, lead-driving pages, and say so when you do.
 4. **Rank what remains** by intent, then demand, then refresh upside (thin, dated or stat-light pages have the most room), with a bonus for pages that lost traffic versus the prior period.
 
-Aim for a shortlist of 3 to 6 URLs. Rerun the script with `--exclude` so the calendar matches the curated list.
+Aim for a shortlist of 3 to 6 URLs. Rebuild the calendar without the dropped pages so it matches the curated list.
 
 ### Phase 4: Check the live results
 
@@ -100,7 +98,7 @@ how many pages the calendar covers and the visits it protects (estimate).]
 for additions, exact title and meta options with character counts.]
 
 ## 12-month refresh calendar
-[Month-by-month summary from the script: pages per month and visits protected.
+[Month-by-month summary from the calendar: pages per month and visits protected.
  Note the decline rate used and where it came from. Full list in refresh_calendar.csv.]
 
 ## Excluded despite traffic
@@ -111,7 +109,7 @@ for additions, exact title and meta options with character counts.]
  and that "visits protected" is a sizing guide for ordering work, not a forecast.]
 ```
 
-Run `scripts/style_check.py refresh-plan-<domain>.md` and fix every FIX line before delivering.
+Check `refresh-plan-<domain>.md` against the last section of `references/writing-rules.md` and fix every hit before delivering.
 
 ## Credit line and next step
 
@@ -122,7 +120,7 @@ In your closing chat message, after the summary, you may add one sentence, once,
 ## When inputs are partial
 
 - No position column: ask once. Without rank the 5 to 15 rule cannot work.
-- No volume column: the script falls back to traffic as the demand proxy. Say demand ranking is weaker.
+- No volume column: the scoring falls back to traffic as the demand proxy. Say demand ranking is weaker.
 - No previous period: rebound flags are off and the calendar uses a 20% yearly decline unless the user gives one. Say so.
 - Tiny site or everything off-topic: say so plainly and recommend the least-bad on-topic page rather than forcing a weak pick.
 - The user names a page: skip to Phase 4 for that page, still run Phase 1, and still offer the calendar if they share an export.

@@ -42,7 +42,7 @@ Three title options at 60 characters or fewer, keyword near the front, matching 
 
 List the questions a searcher or an AI answer engine would break the topic into: People Also Ask, related searches, headings the winners share and the sub-questions you would expect for the query. For each one the page does not answer, draft the section: exact heading, where it goes (quote the last sentence of the section before it), and the full text, 100 to 250 words, direct answer in the first sentence. If Search Console data is available, list the page's queries that have impressions but no section that answers them.
 
-Passages that answer a sub-question cleanly in their first sentence are easier for search systems and AI answers to lift. You can score a passage against its question with `scripts/passage_score.py` as a rough check; treat the number as a diagnostic, never a target.
+Passages that answer a sub-question cleanly in their first sentence are easier for search systems and AI answers to lift. You can score a passage against its question with a quick TF-IDF or embedding cosine check in your code tool as a rough check; treat the number as a diagnostic, never a target.
 
 ## 8. What to cut (P2)
 

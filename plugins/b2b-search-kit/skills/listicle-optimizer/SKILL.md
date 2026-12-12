@@ -86,17 +86,11 @@ Audit only: the gap list plus tailored paste blocks, each labeled with exactly w
 
 ### 5. Optional Word report
 
-`scripts/build_report.js` renders a styled .docx from a JSON spec (see `scripts/report-spec.example.json`): headings, paragraphs, bullets, copy-paste boxes, tables and a scorecard that colors Y, ~ and N. It needs Node and the `docx` package (`npm install docx`). Set `preparedBy` and `footer` to the user's own company unless they want the default credit.
-
-```bash
-node scripts/build_report.js spec.json "Listicle audit - example.docx"
-```
-
-Render a page or two to an image to check the scorecard and boxes before sharing.
+When the user wants a report file, build a styled .docx with whatever document tool the session offers (a Word or document skill, or a document artifact). `references/report-spec.example.json` shows the content and order: a title block with the page and date, the scorecard as a table with Y, ~ and N cells colored green, amber and red, headings, short paragraphs, bullets, copy-paste boxes for the rewritten sections and a closing credit. Put the user's own company in the "prepared by" line and footer unless they want the default credit. Render a page or two to an image to check the scorecard and boxes before sharing.
 
 ### 6. Check before delivery
 
-Run `scripts/style_check.py` on the rewrite and the summary. Fix every FIX line and read every REVIEW line.
+Check the rewrite and the summary against the last section of `references/writing-rules.md`. Fix every em dash, banned phrase and serial comma, and read every pattern hit.
 
 ## Honesty rules
 

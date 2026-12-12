@@ -56,4 +56,4 @@ Write the way a specific practitioner in the reader's field writes a note to a p
 
 ## Check before saving
 
-Run `scripts/style_check.py <file>` on every text deliverable (markdown, HTML or plain text; for a .docx, check the text you wrote into it). Fix every FIX line. Read every REVIEW line and rewrite only the ones that match a pattern above; ignore hits inside quotes, product names and kept client copy.
+Check every text deliverable against this file before you save it (for a .docx, check the text you wrote into it). With your code tool, search the text for em dashes, for each phrase in the lists above and for ", and" or ", or" closing a list of three or more. Fix every em dash, banned phrase and serial comma. Read each pattern hit and rewrite only the ones that match a pattern above; ignore hits inside quotes, product names and kept client copy.

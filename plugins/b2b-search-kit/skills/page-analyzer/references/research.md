@@ -62,11 +62,12 @@ List the questions a searcher, or an AI answer engine breaking the query into pa
 
 Pick the 5 to 8 most important sub-questions. Score the page's best passage for each, and the AI Overview's cited passage where one exists, with:
 
-```bash
-python3 scripts/passage_score.py --query "<sub-question>" --file passages.json --competitor "<cited passage>"
-```
+Use your code tool. Split the page into passages (one per heading section, or per paragraph where sections are long) and compare each to the sub-question:
 
-The script uses a sentence-embedding model when it can, and falls back to word overlap when it cannot; it prints which method ran. Use scores to compare passages against each other and against the cited passage. They are evidence to record, not pass marks: revise a passage once if it scores weak and the revision also reads better, and never keep rewording to chase a number.
+- **Preferred:** cosine similarity between sentence embeddings, where an embedding library is already available in your environment.
+- **Fallback:** cosine similarity between TF-IDF vectors of the question and each passage (lowercased words, English stop words removed), fit on the question, the page's passages and the cited passage together.
+
+Say which method ran. Use scores to compare passages against each other and against the cited passage. They are evidence to record, not pass marks: revise a passage once if it scores weak and the revision also reads better, and never keep rewording to chase a number.
 
 Flag pairs of sections that score very close to each other on the same sub-question: they compete instead of covering different ground.
 

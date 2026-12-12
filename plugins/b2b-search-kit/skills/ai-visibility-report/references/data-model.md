@@ -1,6 +1,6 @@
 # Data files
 
-All files are JSON, in one folder. `scripts/build_report.py --data <folder> --check` validates them.
+All files are JSON, in one folder. Run the checks at the end of this file before building the report.
 
 ## client.json
 
@@ -74,3 +74,13 @@ One row per prompt, engine and check:
   ]
 }
 ```
+
+## Checks before building
+
+- `client.json` has `client` and `brands`.
+- `groups.json` includes `{"group": "All prompts", "kind": "All", "order": 0}`.
+- Every answer has `check_no`, `check_date`, `prompt_id`, `prompt`, `engine` and `status`, and `status` is Answered, Failed or No answer.
+- Every answered row has a `tier` from the method's tier table and a `tier_rank` that matches it (Not named 0 through Top pick 4), a `sentiment` that is blank or Positive, Neutral, Mixed or Negative, and no sentiment when the tier is Not named.
+- Every answer's `group` exists in `groups.json`.
+- Every statement has text and a `framing` from the method's framing table.
+

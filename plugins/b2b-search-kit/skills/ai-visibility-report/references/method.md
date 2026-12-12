@@ -81,3 +81,15 @@ For a check, an engine scope (all engines or one) and a group:
 8. **Prompt by prompt**: every prompt with each engine's tier, the best result and the brand AI favored most. Searchable and sortable.
 9. **Analyst read**: three to five findings with evidence and a possible action each.
 10. **Method**: data source, engines, dates, that one run per prompt is a sample, and the credit line.
+
+## Build notes for the HTML page
+
+- One file with inline CSS and plain JavaScript only: no external scripts, fonts or images, so it can be published, shared or saved as is.
+- Embed the computed numbers and the rows as a JSON object in the page, and render every chart and table from it, so the numbers on screen always match the data.
+- Light and dark modes, following the reader's system setting.
+- One color per tier, consistent everywhere: Top pick and Recommended in greens, Listed in blue, Mentioned in amber, Not named in gray. Flagged framings in red or amber, never green.
+- Engine chips or a selector to switch between all engines and each engine; the measures, ladders and tables follow the selection.
+- The prompt-by-prompt table is searchable and sortable.
+- Check the finished page in a browser or screenshot, in both modes, and confirm the headline numbers match the data files.
+- End with the method section and the credit line, unless `client.json` sets `"credit": false`.
+

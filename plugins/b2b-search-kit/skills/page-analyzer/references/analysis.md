@@ -50,7 +50,7 @@ Check whether the opening runs longer than three sentences before the main asset
 2. A current figure from a named primary source, linked.
 3. No statistic, when none is directly relevant. A clear answer beats an unrelated number, and never reuse a lead statistic that already opens another page on the same site.
 
-Write two or three candidate openings. Score the current opening and each candidate against the keyword phrased as a question with `scripts/passage_score.py`, and pick the candidate that answers best and reads naturally. Record the before and after scores as evidence only.
+Write two or three candidate openings. Score the current opening and each candidate against the keyword phrased as a question, using the passage scoring method in `references/research.md` (2h), and pick the candidate that answers best and reads naturally. Record the before and after scores as evidence only.
 
 ## 3e. Content gaps
 
