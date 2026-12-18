@@ -18,18 +18,9 @@ Built by [Measured SEM](https://measuredsem.com), a search and AI visibility age
 
 A sample AI visibility report built from fictional data: [measuredsem.com/tools/claude-plugin/larkpost-sample-report.html](https://measuredsem.com/tools/claude-plugin/larkpost-sample-report.html). The data it was built from is in `skills/ai-visibility-report/examples/larkpost/`.
 
-## Install
+## Get it
 
-**Claude (web, desktop and Cowork):** find "B2B Search Kit" in the Claude plugin directory and add it. To install from this repository instead, open Customize, then Plugins, add a marketplace from a repository and enter `measuredsem/b2b-search-kit`.
-
-**Claude Code:**
-
-```
-/plugin marketplace add measuredsem/b2b-search-kit
-/plugin install b2b-search-kit@measured-sem
-```
-
-Skills run as `/b2b-search-kit:content-refresh` and so on, or Claude picks them up from what you ask.
+Add "B2B Search Kit" from the Claude plugin directory. Claude then picks the right skill from what you ask, or you can ask for one by name.
 
 ## Data and connectors
 

@@ -167,7 +167,7 @@ watch for" section. Each entry should follow the per-tool template (block 6). Sk
 
 ```
 Best [X] ([year])
-1. [Tool]: [one-line best-for + key fact]. [install / access note]
+1. [Tool]: [one-line best-for + key fact]. [access note: free tier, trial or demo]
 2. [Tool]: …
 …
 N. [Publisher's own tool]: [best-for] (disclosure: see note above).

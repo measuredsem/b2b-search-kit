@@ -44,7 +44,7 @@ Several pages: audit each against the same standard, then add a matrix of criter
 
 ### 2. Read the page and what beats it
 
-Fetch the listicle (use a browser tool if the fetch returns an empty shell). Fetch the 3 to 5 pages ranking for the same query and note what they do that this page does not. For very long pages, have a subagent return the heading outline, the per-entry field structure, whether the publisher self-ranks and which scorecard elements are present.
+Fetch the listicle (use a browser tool if the fetch returns an empty page). Fetch the 3 to 5 pages ranking for the same query and note what they do that this page does not. For very long pages, have a subagent return the heading outline, the per-entry field structure, whether the publisher self-ranks and which scorecard elements are present.
 
 ### 2a. Research the query
 
@@ -74,7 +74,7 @@ Set the outline first: target stack, per-entry heading pattern, method section, 
 - every original link kept or deliberately re-homed with a note
 - never an invented figure; mark a gap like `[add from vendor pricing page]` instead
 
-Alongside it, an audit summary: a one-sentence verdict, the framework classification and chosen stack, what the page already does well, what was missing by lever and changes that live outside the copy (inbound link edits, schema install, date fixes in the CMS, off-page authority notes).
+Alongside it, an audit summary: a one-sentence verdict, the framework classification and chosen stack, what the page already does well, what was missing by lever and changes that live outside the copy (inbound link edits, adding schema, date fixes in the CMS, off-page authority notes).
 
 Audit only: the gap list plus tailored paste blocks, each labeled with exactly where it goes.
 

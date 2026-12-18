@@ -61,14 +61,8 @@ Appendix A: changes outside the page (inbound link edits, asset hosting and CMS 
 - one self-contained HTML file, styles and script inline, the site's colors, fonts and logo
 - every external number linked to its source; internally computed outputs labeled as such
 - mobile-friendly, labeled controls, keyboard accessible, no browser storage
-- a height reporter so it sizes inside an iframe:
-
-```javascript
-function reportHeight(){var h=Math.max(document.documentElement.scrollHeight,document.body.scrollHeight);if(window.parent!==window){window.parent.postMessage({type:'embed-height',height:h},'*');}}
-window.addEventListener('load',reportHeight);window.addEventListener('resize',function(){setTimeout(reportHeight,60);});
-```
-
-- a second file with the CMS paste snippet: an iframe pointing at a placeholder hosted URL and a listener that resizes it on the message above, with comments on how to host and paste it
+- a height reporter so it sizes inside an iframe: a few lines that measure the page's full height when it loads and when the window resizes, and send that height to the parent page in a message labeled embed-height
+- a second file with the CMS paste snippet: an iframe pointing at a placeholder hosted URL and a listener that resizes it when the embed-height message arrives, with comments on how to host and paste it
 - set layout-critical styles inline in the markup, since some page builders strip styles added by script
 
 ## QA checklist

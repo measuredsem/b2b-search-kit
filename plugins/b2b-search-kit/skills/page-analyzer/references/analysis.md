@@ -10,14 +10,7 @@ Three options, each at 60 characters or fewer, keyword near the front, a year wh
 
 Two or three options at 150 to 160 characters, keyword included naturally, matching the intent, with a value statement or plain next step.
 
-Verify every count in code:
-
-```bash
-python3 -c "
-for t in ['Title 1', 'Title 2', 'Title 3']: print(len(t), 'OK' if len(t) <= 60 else 'TOO LONG', t)
-for m in ['Meta 1', 'Meta 2']: print(len(m), 'OK' if 150 <= len(m) <= 160 else 'CHECK', m)
-"
-```
+Count the characters of every title and meta description option before handing them over, and show each count next to its option: titles at 60 characters or fewer, meta descriptions between 150 and 160.
 
 ## 3c. Facts, dates and stale copy
 

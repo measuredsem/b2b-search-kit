@@ -31,7 +31,7 @@ Set up a task list for the phases below when the tool is available.
 
 Before scoring, decide what the site is about. Every off-topic exclusion flows from this.
 
-1. Fetch the homepage and two or three product or category pages (WebFetch; use a browser tool if the fetch returns an empty JavaScript shell).
+1. Fetch the homepage and two or three product or category pages (WebFetch; use a browser tool if the fetch returns an empty page).
 2. Write a short focus statement: the core offering, the buyer, the content topics that feed the funnel and the topics that sit outside it. Be specific. It appears in the report and is the rule for Phase 3.
 
 ### Phase 2: Score the export and draft the calendar

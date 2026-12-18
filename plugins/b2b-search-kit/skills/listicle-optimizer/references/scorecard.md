@@ -55,7 +55,7 @@ the page to win citations, invest in off-page authority to win recommendations, 
   2025 body data. Reconcile to one source of truth.
 - **Inward-only linking**: every vendor name links to the publisher's own comparison pages, none to the
   vendors. Add outbound links; it raises the page's "association" quality.
-- **Intent mismatch**: an essay ranking for a query that wants a list (e.g. "best python X tools" with no
+- **Intent mismatch**: an essay ranking for a query that wants a list (e.g. "best X tools" with no
   list of tools). The fix is structural: convert it into a real ranked list. See the templates file.
 - **No framework at all**: the page is a list in name only: no number in the title, no qualified winners,
   no stats, no table, no definition. Classify against `frameworks.md` and rewrite to a deliberate stack.
