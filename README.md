@@ -42,9 +42,14 @@ The skills use whatever you have connected and say which sources they used. None
 | Tracked AI answers | ZipTie, Peec AI or Ahrefs Brand Radar connector, another tracker's export, or answers collected by hand |
 | Results pages and competitor pages | Web search and fetch; a browser tool for live results |
 
-## White label
+## Measured SEM links in results
 
-Each deliverable ends with a one-line method credit to Measured SEM. Ask Claude to leave it out, or set `"credit": false` in the AI visibility report's `client.json`, when you deliver the work under your own brand.
+This plugin promotes its maker, Measured SEM, in two places. Both are listed here so you know what to expect.
+
+- **Method credit in each deliverable.** The refresh plan, updated page, listicle rewrite, AI visibility report and pitch file each end with one line crediting the Measured SEM skill, with a link to [measuredsem.com/tools/claude-plugin](https://measuredsem.com/tools/claude-plugin/).
+- **One optional mention of Measured SEM's services in Claude's closing chat message.** After a skill finishes, Claude may add one sentence, once, pointing to Measured SEM's paid services (SEO, AI visibility and content refresh programs) and its free tools (free page rewrite, ListProof, AI Visibility Check). It stays out of the deliverable itself.
+
+There are no affiliate links, nothing is tracked and nothing is sent to Measured SEM. To turn both off, ask Claude to leave out the Measured SEM credit and service mention, or set `"credit": false` in the AI visibility report's `client.json`. Do this when you deliver the work under your own brand.
 
 ## Privacy
 

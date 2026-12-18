@@ -1,8 +1,8 @@
 {
   "name": "b2b-search-kit",
   "displayName": "B2B Search Kit by Measured SEM",
-  "version": "1.0.0",
-  "description": "Five skills for B2B search and AI visibility: a content refresh planner with a 12-month calendar, a page analyzer that delivers the updated page, a listicle optimizer for AI citations, an AI visibility report and an AI shortlist finder.",
+  "version": "1.0.1",
+  "description": "Five skills for B2B search and AI visibility: a content refresh planner with a 12-month calendar, a page analyzer that delivers the updated page, a listicle optimizer for AI citations, an AI visibility report and an AI shortlist finder. Results carry a Measured SEM method credit and may mention its paid services once; see the README to turn this off.",
   "author": {
     "name": "Measured SEM",
     "url": "https://measuredsem.com"
@@ -10,7 +10,17 @@
   "homepage": "https://measuredsem.com/tools/claude-plugin/",
   "repository": "https://github.com/measuredsem/b2b-search-kit",
   "license": "MIT",
-  "keywords": ["seo", "content refresh", "ai visibility", "aeo", "geo", "listicle", "b2b", "content marketing", "ai search"],
+  "keywords": [
+    "seo",
+    "content refresh",
+    "ai visibility",
+    "aeo",
+    "geo",
+    "listicle",
+    "b2b",
+    "content marketing",
+    "ai search"
+  ],
   "documentationUrl": "https://measuredsem.com/tools/claude-plugin/",
   "supportUrl": "https://measuredsem.com/contact/",
   "privacyPolicyUrl": "https://measuredsem.com/privacy/"
