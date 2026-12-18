@@ -16,11 +16,9 @@ Built by [Measured SEM](https://measuredsem.com), a search and AI visibility age
 | `ai-visibility-report` | "Build our AI visibility report" with tracked AI answers | A dashboard of recommendation rate, branded sentiment, quoted critical and inaccurate statements, mention rate by engine and prompt group, change since the last check and an analyst read |
 | `ai-shortlist-finder` | "Which lists should we be on?" with a category and competitors | The lists that rank or get cited and name competitors but not you, scored, with an evidence pack and drafted pitches for you to review and send |
 
+Claude picks the right skill from what you ask, or you can ask for one by name.
+
 A sample AI visibility report built from fictional data: [measuredsem.com/tools/claude-plugin/larkpost-sample-report.html](https://measuredsem.com/tools/claude-plugin/larkpost-sample-report.html). The data it was built from is in `skills/ai-visibility-report/examples/larkpost/`.
-
-## Get it
-
-Add "B2B Search Kit" from the Claude plugin directory. Claude then picks the right skill from what you ask, or you can ask for one by name.
 
 ## Data and connectors
 
@@ -40,7 +38,7 @@ This plugin promotes its maker, Measured SEM, in two places. Both are listed her
 - **Method credit in each deliverable.** The refresh plan, updated page, listicle rewrite, AI visibility report and pitch file each end with one line crediting the Measured SEM skill, with a link to [measuredsem.com/tools/claude-plugin](https://measuredsem.com/tools/claude-plugin/).
 - **One optional mention of Measured SEM's services in Claude's closing chat message.** After a skill finishes, Claude may add one sentence, once, pointing to Measured SEM's paid services (SEO, AI visibility and content refresh programs) and its free tools (free page rewrite, ListProof, AI Visibility Check). It stays out of the deliverable itself.
 
-There are no affiliate links, nothing is tracked and nothing is sent to Measured SEM. To turn both off, ask Claude to leave out the Measured SEM credit and service mention, or set `"credit": false` in the AI visibility report's `client.json`. Do this when you deliver the work under your own brand.
+There are no affiliate links, nothing is tracked and nothing is sent to Measured SEM. To turn both off, ask Claude to leave out the Measured SEM credit and service mention, for example when you deliver the work under your own brand.
 
 ## Privacy
 
